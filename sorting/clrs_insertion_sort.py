@@ -14,7 +14,7 @@ def insertion_sort_clrs(A):
             i = i - 1
         A[i+1] = key
 
-arr = [9,6,5,3,1]
+arr = [5,2,4,6,1,3]
 print("Before Sort",arr)
 insertion_sort_clrs(arr)
 print("After Sort ",arr)
@@ -80,11 +80,11 @@ print("swap time", end - start)
 
 
 # Output
-# Before Sort [9, 6, 5, 3, 1]
-# After Sort  [1, 3, 5, 6, 9]
+# Before Sort [5, 2, 4, 6, 1, 3]
+# After Sort  [1, 2, 3, 4, 5, 6]
 # Before Sort v2 [9, 6, 5, 3, 1]
 # After Sort v2 [1, 3, 5, 6, 9]
-# clrs time 0.83803287500632
-# swap time 1.305903832995682
-# clrs time 2.6783915410051122
-# swap time 5.0912975420069415
+# clrs time 0.8316874589945655
+# swap time 1.358511415994144
+# clrs time 2.743471750000026
+# swap time 5.137141999992309
